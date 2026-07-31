@@ -1,4 +1,7 @@
-export const metadata = {
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
   title: "Pratik Berad | Data Analyst Portfolio",
   description:
     "Portfolio of Pratik Berad showcasing Data Analytics, Power BI, SQL, Python, Excel, and Dashboard projects.",
@@ -11,3 +14,15 @@ export const metadata = {
     "Portfolio",
   ],
 };
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
